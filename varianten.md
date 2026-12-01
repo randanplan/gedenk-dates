@@ -32,6 +32,8 @@
                         4
 ```
 
+![Variante 1 Tattoo-Beispiel](./tattoo-bilder/variante-1.png)
+
 ## Variante 2: Schmales Hochformat (kompakt in der Breite)
 
 ```text
@@ -57,6 +59,8 @@
                       4
 ```
 
+![Variante 2 Tattoo-Beispiel](./tattoo-bilder/variante-2.png)
+
 ## Variante 3: Flaches Querformat (Panorama Stil)
 
 ```text
@@ -76,6 +80,8 @@
                   2
 ```
 
+![Variante 3 Tattoo-Beispiel](./tattoo-bilder/variante-3.png)
+
 ## Variante 4: Gemischt & sehr kompakt (maximale Dichte)
 
 ```text
@@ -93,6 +99,8 @@
 3 1 . 1 2 . 1 9 7 0
   4
 ```
+
+![Variante 4 Tattoo-Beispiel](./tattoo-bilder/variante-4.png)
 
 ## Variante 5: Minimalistisches Date Grid (Fine-Line Tattoo-Stil)
 
@@ -119,6 +127,8 @@
                               4
 ```
 
+![Variante 5 Tattoo-Beispiel](./tattoo-bilder/variante-5.png)
+
 ## Variante 6: Diagonales 7-Schnittpunkte-Gitter
 
 ```text
@@ -135,6 +145,8 @@
 3 1 . 0 1 . 1 9 3 0
             2
 ```
+
+![Variante 6 Tattoo-Beispiel](./tattoo-bilder/variante-6.png)
 
 ## Variante 7: Gestaffeltes 7-Schnittpunkte-Gitter
 
@@ -154,3 +166,5 @@
               1
               2
 ```
+
+![Variante 7 Tattoo-Beispiel](./tattoo-bilder/variante-7.png)
